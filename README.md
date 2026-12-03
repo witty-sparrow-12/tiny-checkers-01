@@ -31,3 +31,20 @@ Local verification (kit practice trial 0, run with the kit's own
 grade-local): Elo 1131, 7 wins / 14 draws / 3 losses over 24 games.
 Head-to-head against the house baseline (checkers-lite at 7 plies)
 over 24 ballot games: 19 wins, 5 draws, 0 losses.
+
+## Ladder results
+
+Score rates against the house ladder's fixed levels, measured locally
+over ballot-sampled games (small samples, so treat these as indicative):
+
+- depth-4 (Elo 911): 95.8%
+- depth-6 (Elo 1087): 54.2%
+- depth-8 (Elo 1235): 37.5%
+- nodes-32k (Elo 1285): 43.8%
+
+Repeat runs of practice trial 0/1 gave Elo 1056 and 1151, so the
+engine sits around Elo 1100 in the official pipeline (mean of the
+three runs ≈ 1103): comfortably above the house baseline, which is
+what the prize gate asks for, but short of the ladder's top rungs —
+the nodes-125k levels (Elo 1385 and up) stay out of reach at this
+size, and no tuning within the 4 KB budget changed that picture.
